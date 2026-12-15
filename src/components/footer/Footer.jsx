@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import footerLogo from "../../assets/shared/logo.png";
+import footerLogo from "../../assets/shared/logo.jpg";
 import SocialIcons from "../minicomponents/SocialIcons";
 
 const Footer = () => {

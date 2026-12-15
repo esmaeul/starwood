@@ -1,18 +1,22 @@
+import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
 import MotionContext from "../context/MotionContext";
-
-import BahraMap from "../components/map/BahraMap";
 import HeadOfficeMap from "../components/map/HeadOfficeMap";
 import MapRiyadh from "../components/map/RiyadhMap";
 import FactoryMap from "../components/map/FactoryMap";
 import { Link } from "react-router-dom";
-import { FaFacebook, FaInstagram, FaXTwitter, FaYoutube } from "react-icons/fa6";
+import {
+  FaFacebook,
+  FaInstagram,
+  FaXTwitter,
+  FaYoutube,
+} from "react-icons/fa6";
 import { FaWhatsappSquare } from "react-icons/fa";
-import { useTranslation } from "react-i18next";
+
 import { useContext } from "react";
 
 const Contact = () => {
-  const { t } = useTranslation("contactRoute");
+  const { t } = useTranslation("callus");
   const { containerVariants, itemVariants } = useContext(MotionContext);
 
   return (
@@ -36,14 +40,14 @@ const Contact = () => {
                 </Link>
               </li>
               <li className="facebook">
-                        <Link
-                          className=" hover:text-facebookColor text-md transition"
-                          to="https://www.facebook.com/share/1F7thgmfGb/?mibextid=wwXIfr"
-                          target="_blank"
-                        >
-                          <FaFacebook />
-                        </Link>
-                      </li>
+                <Link
+                  className=" hover:text-facebookColor text-md transition"
+                  to="https://www.facebook.com/share/1F7thgmfGb/?mibextid=wwXIfr"
+                  target="_blank"
+                >
+                  <FaFacebook />
+                </Link>
+              </li>
               <li className="instagram">
                 <Link
                   className=" hover:text-instaColor text-md transition"
@@ -104,20 +108,6 @@ const Contact = () => {
               className="container"
             >
               <FactoryMap />
-            </motion.div>
-          </div>
-          <div className="w-screen bg-transparent flex flex-col">
-            <h1 className="text-center py-6 text-4xl font-semibold text-globalColor0">
-              {t("bahra")}
-            </h1>
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              variants={itemVariants}
-              viewport={{ amount: 0.5 }}
-              className="container"
-            >
-              <BahraMap />
             </motion.div>
           </div>
           <div className="w-screen bg-transparent flex flex-col">

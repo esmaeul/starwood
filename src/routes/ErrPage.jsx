@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import NavbarLg from "../components/navbar/NavbarLg";
 import NavbarSm from "../components/navbar/NavbarSm";
 import { useEffect, useState } from "react";
-import logo from "../../src/assets/shared/logo.png";
+import logo from "../../src/assets/shared/logo.jpg";
 import Footer from "../components/footer/Footer";
 
 const ErrPage = () => {
@@ -29,7 +29,7 @@ const ErrPage = () => {
       },
       {
         threshold: 0.1,
-      }
+      },
     );
     sections.forEach((section) => {
       observer.observe(section);

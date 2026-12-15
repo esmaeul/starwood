@@ -3,7 +3,7 @@ import { Link, Outlet } from "react-router-dom";
 import NavbarLg from "../components/navbar/NavbarLg";
 import NavbarSm from "../components/navbar/NavbarSm";
 import { useState } from "react";
-import logo from "../../src/assets/shared/logo.png";
+import logo from "../../src/assets/shared/logo.jpg";
 import Footer from "../components/footer/Footer";
 
 const Root = () => {
@@ -20,7 +20,7 @@ const Root = () => {
         <div className="container flex items-center justify-between min-h-full transition">
           {/* Start Logo */}
           <Link to="/">
-            <img className="sm:h-28 h-24" src={logo} alt="logo" />
+            <img className="sm:h-28 sm:w-32 h-24" src={logo} alt="logo" />
           </Link>
           {/* End Logo */}
           <div

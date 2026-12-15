@@ -4,7 +4,7 @@ import "leaflet/dist/leaflet.css";
 import { useTranslation } from "react-i18next";
 
 // factory coordinates
-const factoryCoordinates = [21.422200639812875, 39.471974146326836];
+const factoryCoordinates = [21.9416597, 39.3612545];
 
 // Default marker icon configuration for React Leaflet
 delete L.Icon.Default.prototype._getIconUrl;
@@ -33,7 +33,7 @@ const FactoryMap = () => {
             <Popup>
               <span className="text-blue-600 font-bold">
                 <a
-                  href="https://maps.app.goo.gl/JQLU5h6863UwQ6C26"
+                  href="https://maps.app.goo.gl/WFjbdwJrDSrBZUiu9"
                   target="_blank"
                 >
                   {t("visit")}
